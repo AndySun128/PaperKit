@@ -1,0 +1,79 @@
+\documentclass[UTF8,12pt,a4paper]{ctexart}
+\usepackage{amsmath,amssymb,geometry,xcolor,tikz,adjustbox,graphicx}
+\geometry{margin=22mm}
+\setlength{\parindent}{0pt}
+\linespread{1.35}
+\begin{document}
+\begin{center}\Large\bfseries 物理专项 · 电路与力学\end{center}
+\par\medskip\textbf{1.} 如图，电源电压为 $6$ V，电阻 $R=12\,\Omega$。闭合开关后，求电流表示数。\par
+\par\noindent\begin{minipage}{\linewidth}\centering\vspace*{3mm}
+\scalebox{0.8}{%
+\begin{tikzpicture}[x=1mm,y=-1mm,line width=0.55pt,>=stealth,font=\small]
+\path[use as bounding box] (0,0) rectangle (94.0,48.0);
+\draw (10.0,12.0) -- (25.0,12.0);
+\draw (25.0,12.0) -- (30.0,12.0);
+\draw (42.0,12.0) -- (47.0,12.0);
+\draw (30.0,9.8) -- (42.0,9.8) -- (42.0,14.2) -- (30.0,14.2) -- (30.0,9.8);
+\draw (47.0,12.0) -- (59.0,12.0);
+\draw (59.0,12.0) -- (62.8,12.0);
+\draw (71.2,12.0) -- (75.0,12.0);
+\draw (67.0,12.0) circle (4.2mm);
+\node[inner sep=0pt] at (67.0,12.0) {A};
+\draw (75.0,12.0) -- (84.0,12.0);
+\draw (84.0,12.0) -- (84.0,37.0);
+\draw (84.0,37.0) -- (66.0,37.0);
+\draw (66.0,37.0) -- (63.0,37.0);
+\draw (53.0,37.0) -- (50.0,37.0);
+\fill (63.0,37.0) circle (0.65mm);
+\fill (53.0,37.0) circle (0.65mm);
+\draw (63.0,37.0) -- (53.0,37.0);
+\draw (50.0,37.0) -- (41.0,37.0);
+\draw (25.0,37.0) -- (31.7,37.0);
+\draw (34.3,37.0) -- (41.0,37.0);
+\draw (31.7,33.0) -- (31.7,41.0);
+\draw (34.3,35.0) -- (34.3,39.0);
+\draw (25.0,37.0) -- (10.0,37.0);
+\draw (10.0,37.0) -- (10.0,12.0);
+\node[inner sep=0pt] at (36.0,5.0) {R};
+\node[inner sep=0pt] at (58.0,45.0) {S};
+\node[inner sep=0pt] at (33.0,44.0) {6 V};
+\end{tikzpicture}}
+\par\vspace*{3mm}\end{minipage}\par
+\par\medskip\textbf{2.} 质量为 $m$ 的物块在光滑斜面上静止。拉力 $F$ 沿斜面向上，倾角为 $\theta$，求拉力大小。\par
+\par\noindent\begin{minipage}{\linewidth}\centering\vspace*{3mm}
+\begin{tikzpicture}[x=1mm,y=-1mm,line width=0.55pt,>=stealth,font=\small]
+\path[use as bounding box] (0,0) rectangle (98.0,50.0);
+\draw (10.0,42.0) -- (82.0,42.0) -- (82.0,6.0) -- (10.0,42.0);
+\draw (39.0,27.5) -- (55.0,19.5) -- (50.0,9.5) -- (34.0,17.5) -- (39.0,27.5);
+\draw[->] (52.5,14.5) -- (76.0,2.75);
+\draw (18.944,37.528) -- (18.987,37.614) -- (19.029,37.701) -- (19.07,37.789) -- (19.11,37.877) -- (19.15,37.965) -- (19.188,38.053) -- (19.226,38.142) -- (19.263,38.232) -- (19.299,38.321) -- (19.334,38.411) -- (19.368,38.502) -- (19.401,38.592) -- (19.434,38.683) -- (19.466,38.775) -- (19.496,38.866) -- (19.526,38.958) -- (19.555,39.05) -- (19.583,39.143) -- (19.61,39.235) -- (19.636,39.328) -- (19.662,39.421) -- (19.686,39.515) -- (19.71,39.609) -- (19.732,39.702) -- (19.754,39.797) -- (19.775,39.891) -- (19.795,39.985) -- (19.814,40.08) -- (19.832,40.175) -- (19.849,40.27) -- (19.865,40.365) -- (19.881,40.461) -- (19.895,40.556) -- (19.909,40.652) -- (19.921,40.748) -- (19.933,40.843) -- (19.944,40.939) -- (19.953,41.036) -- (19.962,41.132) -- (19.97,41.228) -- (19.977,41.324) -- (19.983,41.421) -- (19.988,41.517) -- (19.993,41.614) -- (19.996,41.71) -- (19.998,41.807) -- (20.0,41.903) -- (20.0,42.0);
+\node[inner sep=0pt] at (44.5,18.5) {m};
+\node[inner sep=0pt] at (65.0,4.0) {F};
+\node[inner sep=0pt] at (29.0,38.0) {$\theta$};
+\node[inner sep=0pt] at (85.0,6.0) {B};
+\node[inner sep=0pt] at (6.0,42.0) {A};
+\end{tikzpicture}
+\par\vspace*{3mm}\end{minipage}\par
+\par\medskip\textbf{3.} 某导体的伏安测量结果如下。若温度不变，该导体电阻为 \_\_\_\_\_\_。\par
+\par\noindent\begin{minipage}{\linewidth}\centering\vspace*{3mm}
+\begin{adjustbox}{max width=\linewidth}\begin{tabular}{|c|c|c|}\hline
+次数 & 电压 $U$ / V & 电流 $I$ / A\\ \hline
+1 & 1.0 & 0.20\\ \hline
+2 & 2.0 & 0.40\\ \hline
+3 & 3.0 & 0.60\\ \hline
+\end{tabular}\end{adjustbox}
+\par\vspace*{3mm}\end{minipage}\par
+\clearpage\section*{参考答案与解析}
+\par\medskip\textbf{1.} 答案　$0.5$ A。\par
+解析　理想电流表内阻为零，电源电压全部加在电阻上。由 $I=U/R=6/12$ 得 $I=0.5$ A。\par
+知识点　欧姆定律\par
+建议得分点　列出欧姆定律 1 分，代入并给出正确单位 1 分。
+\par\medskip\textbf{2.} 答案　$F=mg\sin\theta$。\par
+解析　沿斜面方向，重力分量向下，大小为 $mg\sin\theta$。物块静止，合力为零，所以拉力等于该分量。\par
+知识点　力的平衡\par
+建议得分点　确定重力分量 2 分，列平衡方程 1 分。
+\par\medskip\textbf{3.} 答案　$5\,\Omega$。\par
+解析　三组数据中，电压与电流的比值均为 $5\,\Omega$。\par
+知识点　伏安法\par
+建议得分点　计算比值 1 分，单位正确 1 分。
+\end{document}

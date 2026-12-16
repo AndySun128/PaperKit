@@ -1,0 +1,26 @@
+@media screen{
+:root{--panel:#fff;--ink:white;--pale:color-mix(in srgb,var(--green) 10%,var(--panel));--wash:color-mix(in srgb,var(--green) 4%,var(--panel))}
+:root[data-theme=dark]{color-scheme:dark;--panel:#1d252e;--bg:#11181f;--line:#394552;--fg:#e6edf4;--muted:#afbdcc;--ink:#101820}
+body,main.app{background:var(--bg);color:var(--fg)}
+header,aside,.box,dialog,dialog.proof,button,input,select,textarea{background:var(--panel);color:var(--fg)}
+#status,nav button,.brand small,.tags,#proofInfo,nav small{color:var(--muted)}
+button:hover,.callfield,.batchBar,.paperEntry:has(.paperPick:checked){background:var(--wash)}
+.primary,.primary:hover,.brand b,.switch:checked{background:var(--green);color:var(--ink);border-color:var(--green)}
+.primary:hover{filter:brightness(1.08)}
+.dot,.bar>div,#palette i{background:var(--green)}
+#pickCount,.link,nav button.active,.badge,.tabs .active{color:var(--green)}
+button:hover,.drop:hover,input:focus,select:focus,textarea:focus,.selected,.chip:has(input:checked){border-color:var(--green)}
+#palette{font-size:13px;border-radius:24px;padding:5px 12px}
+#palette i,.swatches i{display:inline-block;border-radius:50%;width:15px;height:15px}
+.swatches{display:flex;flex-wrap:wrap;gap:10px}
+#themeDialog [aria-pressed=true]{background:var(--pale);border-color:var(--green);color:var(--green)}
+#customTint{padding:2px;cursor:pointer;width:80px;height:36px}
+[data-theme=dark] :is(.drop,.chip,.tabs,.tile,.figbox,.canvas,.modelrow,.scroll,.originalText,.files,.modes button:not(.selected),pre,code,.progress,#proofBody){background:#161e26;color:var(--fg);border-color:var(--line)}
+[data-theme=dark] :is(.badge,.selected,.chip:has(input:checked),.drop:hover,.entry:hover){color:var(--green);background:var(--pale)}
+[data-theme=dark] :is(.warn,#proofInfo details){background:#432f1b;color:#ffda9a}
+[data-theme=dark] .danger{color:#ff998a}
+[data-theme=dark] hr{border-color:var(--line)}
+[data-theme=dark] :is(#sheet,.diagram,.photo){color:#111;background:white;color-scheme:light}
+[data-theme=dark] #sheet{--fg:#111;--muted:#444;--line:#ddd}
+}
+@media print{#sheet{color:#111;background:white}}

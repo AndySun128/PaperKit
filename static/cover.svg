@@ -1,0 +1,9 @@
+<svg width="176" height="124" viewBox="0 0 176 124" fill="none" xmlns="http://www.w3.org/2000/svg">
+<ellipse cx="88" cy="113" rx="61" ry="6" fill="#D6EAE5"/>
+<g transform="rotate(15 94 60)"><rect x="63" y="12" width="77" height="96" rx="8" fill="#C4E7E0" stroke="#7EC7BB"/><rect x="73" y="20" width="57" height="78" rx="5" fill="#E1F4F1"/></g>
+<g transform="rotate(-8 74 64)"><rect x="38" y="10" width="80" height="99" rx="7" fill="#fff" stroke="#80BAAF" stroke-width="1.5"/>
+<path d="M51 25H84 M51 34H104 M51 81H105 M51 90H94" stroke="#BED5D3" stroke-width="4" stroke-linecap="round"/>
+<text x="49" y="64" font-family="Georgia" font-style="italic" font-size="21" fill="#225F60">∫ x² dx</text></g>
+<path d="M22 43v-9h10M144 43v-9h-10M22 73v9h10M144 73v9h-10" stroke="#0C907E" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M19 69H148" stroke="#12BA98" stroke-width="2"/><path d="M19 69H148V52H19Z" fill="url(#a)"/><defs><linearGradient id="a" x1="0" y1="52" x2="0" y2="69" gradientUnits="userSpaceOnUse"><stop stop-color="#20E4AD" stop-opacity="0"/><stop offset="1" stop-color="#20E4AD" stop-opacity=".26"/></linearGradient></defs>
+<circle cx="127" cy="92" r="17" fill="#008976" stroke="#fff" stroke-width="3"/><path d="M127 99V85m-6 6 6-6 6 6" stroke="white" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
